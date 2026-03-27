@@ -1,0 +1,8 @@
+{
+  "name": "PREPIFY - Digital SAT & IELTS Prep",
+  "description": "A high-end preparation platform for Digital SAT and IELTS exams featuring realistic simulations, personalized strategies, and advanced analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
